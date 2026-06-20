@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(#6a5acd, #87cefa);
+  color: white;
+}
+
+h1 {
+  margin-top: 20px;
+}
+
+.info {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-size: 22px;
+}
+
+#game-area {
+  width: 600px;
+  height: 400px;
+  background: white;
+  margin: 20px auto;
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+#star {
+  position: absolute;
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+}
+
+#restart {
+  padding: 10px 20px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#restart:hover {
+  transform: scale(1.05);
+}
